@@ -33,20 +33,14 @@
       -webkit-font-smoothing: antialiased;
       overflow-x: hidden;
     }
-    :focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 2px;
-    }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
     .shell {
       width: 100%;
       max-width: 560px;
       margin: 0 auto;
       padding: var(--space-6) var(--space-4) calc(var(--space-6) * 2);
     }
-    .profile {
-      text-align: center;
-      padding: var(--space-2) var(--space-2) calc(var(--space-4) + var(--space-1));
-    }
+    .profile { text-align: center; padding: var(--space-2) var(--space-2) calc(var(--space-4) + var(--space-1)); }
     .avatar {
       display: block;
       margin: 0 auto;
@@ -67,31 +61,10 @@
       line-height: 1.3;
       letter-spacing: -0.01em;
     }
-    .brand-mark {
-      width: 18px;
-      height: 18px;
-      color: var(--accent);
-      flex-shrink: 0;
-    }
-    .handle {
-      margin: 0;
-      font-size: clamp(0.85rem, 0.82rem + 0.1vw, 0.9rem);
-      color: var(--ink-muted);
-      font-weight: 500;
-    }
-    .bio {
-      margin: var(--space-2) auto var(--space-3);
-      max-width: 34ch;
-      font-size: 14px;
-      line-height: 1.55;
-      color: var(--ink-muted);
-    }
-    .social-row {
-      display: flex;
-      justify-content: center;
-      gap: var(--space-2);
-      flex-wrap: wrap;
-    }
+    .brand-mark { width: 18px; height: 18px; color: var(--accent); flex-shrink: 0; }
+    .handle { margin: 0; font-size: clamp(0.85rem, 0.82rem + 0.1vw, 0.9rem); color: var(--ink-muted); font-weight: 500; }
+    .bio { margin: var(--space-2) auto var(--space-3); max-width: 34ch; font-size: 14px; line-height: 1.55; color: var(--ink-muted); }
+    .social-row { display: flex; justify-content: center; gap: var(--space-2); flex-wrap: wrap; }
     .social-pill {
       display: inline-flex;
       align-items: center;
@@ -128,12 +101,7 @@
       font-size: 15px;
       transition: border-color 180ms var(--ease-out);
     }
-    .tabs {
-      display: flex;
-      gap: 6px;
-      margin-top: var(--space-2);
-      flex-wrap: wrap;
-    }
+    .tabs { display: flex; gap: 6px; margin-top: var(--space-2); flex-wrap: wrap; }
     .tab-btn {
       flex: 0 0 auto;
       min-height: 36px;
@@ -147,11 +115,7 @@
       cursor: pointer;
       transition: background-color 180ms var(--ease-out), color 180ms var(--ease-out);
     }
-    .tab-btn[aria-pressed="true"] {
-      background: var(--ink);
-      color: var(--surface);
-      border-color: var(--ink);
-    }
+    .tab-btn[aria-pressed="true"] { background: var(--ink); color: var(--surface); border-color: var(--ink); }
     .status-banner {
       display: none;
       margin-bottom: var(--space-3);
@@ -162,11 +126,7 @@
       font-size: 13px;
     }
     .status-banner[data-visible="true"] { display: block; }
-    .grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: var(--space-3);
-    }
+    .grid { display: grid; grid-template-columns: 1fr; gap: var(--space-3); }
     .card {
       display: flex;
       gap: var(--space-3);
@@ -179,20 +139,8 @@
     }
     .card:hover { border-color: oklch(0.21 0.012 60 / 0.25); }
     .card[hidden] { display: none; }
-    .card-thumb-wrap {
-      position: relative;
-      flex: 0 0 96px;
-      width: 96px;
-      height: 96px;
-    }
-    .card-thumb {
-      width: 96px;
-      height: 96px;
-      border-radius: 12px;
-      object-fit: cover;
-      display: block;
-      background: var(--pill-bg);
-    }
+    .card-thumb-wrap { position: relative; flex: 0 0 96px; width: 96px; height: 96px; }
+    .card-thumb { width: 96px; height: 96px; border-radius: 12px; object-fit: cover; display: block; background: var(--pill-bg); }
     .code-pill {
       position: absolute;
       top: 6px;
@@ -205,65 +153,15 @@
       font-weight: 700;
       font-variant-numeric: tabular-nums;
     }
-    .card-body {
-      flex: 1 1 auto;
-      min-width: 0;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-    .card-top-row {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      flex-wrap: wrap;
-      margin-bottom: var(--space-1);
-    }
-    .badge {
-      display: inline-block;
-      padding: 2px var(--space-2);
-      border-radius: 999px;
-      background: var(--pill-bg);
-      color: var(--ink);
-      font-size: 11px;
-      font-weight: 700;
-    }
-    .badge--video {
-      background: var(--accent-soft);
-      color: var(--accent);
-    }
-    .meta-chip {
-      font-size: 11px;
-      color: var(--ink-muted);
-      font-weight: 500;
-    }
-    .card-title {
-      margin: 0 0 var(--space-1);
-      font-size: 15px;
-      line-height: 1.38;
-      font-weight: 700;
-      color: var(--ink);
-      overflow-wrap: anywhere;
-    }
-    .card-note {
-      margin: 0 0 var(--space-2);
-      font-size: 13px;
-      line-height: 1.45;
-      color: var(--ink-muted);
-    }
-    .card-footer {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: var(--space-2);
-      flex-wrap: wrap;
-    }
-    .card-price {
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--ink);
-      font-variant-numeric: tabular-nums;
-    }
+    .card-body { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; justify-content: space-between; }
+    .card-top-row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: var(--space-1); }
+    .badge { display: inline-block; padding: 2px var(--space-2); border-radius: 999px; background: var(--pill-bg); color: var(--ink); font-size: 11px; font-weight: 700; }
+    .badge--video { background: var(--accent-soft); color: var(--accent); }
+    .meta-chip { font-size: 11px; color: var(--ink-muted); font-weight: 500; }
+    .card-title { margin: 0 0 var(--space-1); font-size: 15px; line-height: 1.38; font-weight: 700; color: var(--ink); overflow-wrap: anywhere; }
+    .card-note { margin: 0 0 var(--space-2); font-size: 13px; line-height: 1.45; color: var(--ink-muted); }
+    .card-footer { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); flex-wrap: wrap; }
+    .card-price { font-size: 14px; font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; }
     .cta-btn {
       display: inline-flex;
       align-items: center;
@@ -313,7 +211,7 @@
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { transition: none !important; animation: none !important; }
     }
-  </style>
+</style>
 </head>
 <body>
   <main class="shell">
@@ -321,8 +219,7 @@
       <img class="avatar" src="./altoslab_cui_avatar_800x800.png" alt="小脆 Cui" width="84" height="84">
       <h1>
         <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-          <path d="M6 7h12l-1 13H7L6 7Z"/>
-          <path d="M9 7V6a3 3 0 0 1 6 0v1"/>
+          <path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7V6a3 3 0 0 1 6 0v1"/>
         </svg>
         <span>小脆 Cui 好物同款頁</span>
       </h1>
@@ -330,11 +227,10 @@
       <p class="bio">影片跟貼文提過的實體好物都在下面，對應編號點進去就是蝦皮官方／高評價賣場</p>
       <nav class="social-row" aria-label="官方社群連結">
         <a class="social-pill" href="https://www.threads.com/@cui.daily23" target="_blank" rel="noopener noreferrer">Threads @cui.daily23</a>
-        <a class="social-pill" href="https://www.instagram.com/cui.daily23/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a class="social-pill" href="https://www.instagram.com/altoslabofficial/" target="_blank" rel="noopener noreferrer">Instagram</a>
         <a class="social-pill" href="https://www.youtube.com/@CuiPickTW" target="_blank" rel="noopener noreferrer">YouTube 開箱</a>
       </nav>
     </header>
-
     <section class="controls" aria-label="搜尋與分類">
       <input id="q" class="search-input" type="search" placeholder="搜尋編號或品名（如 #01、扭扭樂）" aria-label="搜尋好物">
       <div class="tabs" role="group" aria-label="商品分類">
@@ -344,12 +240,10 @@
         <button class="tab-btn" type="button" data-filter="beauty" aria-pressed="false">美妝＆穿搭</button>
       </div>
     </section>
-
     <div id="net-status" class="status-banner" role="status" aria-live="polite" data-state="offline" data-visible="false">目前為離線狀態，恢復連線後即可開啟蝦皮賣場連結。</div>
     <div id="loading-status" class="status-banner" role="status" data-state="loading" hidden>載入好物清單中…</div>
     <div id="error-status" class="status-banner" role="alert" data-state="error" hidden>連結暫時無法開啟，請改從下方搜尋或重新整理後再試。</div>
     <div id="permission-status" class="status-banner" role="status" data-state="permission" hidden>瀏覽器封鎖了新分頁開啟權限，請允許跳轉後即可前往蝦皮賣場。</div>
-
     <section class="grid" id="product-grid" data-state="ideal" aria-label="精選好物清單">
       <article class="card" data-category="video" data-search="正版 tangle / swirlz 溫變扭扭樂（asmr 開箱影片同款） 開箱影片同款！卡榫聲音超脆，swirlz 霧面款遇手溫變淺青超紓壓 #01">
   <div class="card-thumb-wrap">
@@ -460,18 +354,15 @@
   </div>
 </article>
     </section>
-
     <div id="empty-state" class="empty-state" data-state="empty" hidden>
       <p>找不到符合條件的好物，換個關鍵字或先看全部清單試試看</p>
       <button id="reset-filter" class="reset-btn" type="button">顯示全部好物</button>
     </div>
-
     <footer class="footer">
       <p>內含蝦皮聯盟分潤連結 · 商品價格、庫存與免運券依蝦皮賣場即時頁面為準</p>
-      <p>更新時間：2026-11-29 17:16 (Asia/Taipei)</p>
+      <p>更新時間：2026-11-29 17:31 (Asia/Taipei)</p>
     </footer>
   </main>
-
   <script>
     (function () {
       var activeCat = "all";
@@ -488,9 +379,7 @@
         cards.forEach(function (card) {
           var cat = card.getAttribute("data-category") || "";
           var hay = card.getAttribute("data-search") || "";
-          var catOk = activeCat === "all" || cat === activeCat;
-          var qOk = !term || hay.indexOf(term) !== -1;
-          var show = catOk && qOk;
+          var show = (activeCat === "all" || cat === activeCat) && (!term || hay.indexOf(term) !== -1);
           card.hidden = !show;
           if (show) { visibleCount += 1; }
         });
@@ -533,6 +422,6 @@
       syncNetworkStatus();
       applyFilter();
     })();
-  </script>
+</script>
 </body>
 </html>
