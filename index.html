@@ -162,6 +162,7 @@
     .card-note { margin: 0 0 var(--space-2); font-size: 13px; line-height: 1.45; color: var(--ink-muted); }
     .card-footer { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); flex-wrap: wrap; }
     .card-price { font-size: 14px; font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; }
+    .cta-group { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
     .cta-btn {
       display: inline-flex;
       align-items: center;
@@ -178,6 +179,8 @@
       transition: background-color 180ms var(--ease-out);
     }
     .cta-btn:hover { background: oklch(0.30 0.015 60); }
+    .cta-btn--secondary { background: var(--surface); color: var(--ink); border: 1px solid var(--hairline); }
+    .cta-btn--secondary:hover { background: var(--pill-bg); }
     .empty-state {
       padding: var(--space-6) var(--space-4);
       text-align: center;
@@ -235,10 +238,10 @@
     <section class="controls" aria-label="搜尋與分類">
       <input id="q" class="search-input" type="search" placeholder="搜尋編號或品名（如 #01、扭扭樂、酷澎）" aria-label="搜尋好物">
       <div class="tabs" role="group" aria-label="商品分類">
-        <button class="tab-btn" type="button" data-filter="all" aria-pressed="true">全部好物 (7)</button>
+        <button class="tab-btn" type="button" data-filter="all" aria-pressed="true">全部好物 (9)</button>
         <button class="tab-btn" type="button" data-filter="video" aria-pressed="false">開箱影片同款</button>
         <button class="tab-btn" type="button" data-filter="shopee" aria-pressed="false">蝦皮嚴選</button>
-        <button class="tab-btn" type="button" data-filter="coupang" aria-pressed="false">酷澎火箭速配（即將上架）</button>
+        <button class="tab-btn" type="button" data-filter="coupang" aria-pressed="false">酷澎火箭速配 (1)</button>
         <button class="tab-btn" type="button" data-filter="home" aria-pressed="false">桌面＆居家</button>
         <button class="tab-btn" type="button" data-filter="beauty" aria-pressed="false">美妝＆穿搭</button>
       </div>
@@ -320,10 +323,64 @@
     </div>
   </div>
 </article>
-<article class="card" data-category="beauty" data-network="shopee" data-search="韓系撞色翻領寬鬆針織開衫外套 領口羅紋夠厚實不顯廉價，單穿或當外搭開衫都很乾淨 #05 shopee">
+<article class="card" data-category="home" data-network="shopee" data-search="奶茶色無線藍牙鍵盤  #05 shopee">
   <div class="card-thumb-wrap">
-    <img class="card-thumb" src="./thumbs/item_05.png" alt="韓系撞色翻領寬鬆針織開衫外套" width="112" height="112" loading="lazy">
+    <img class="card-thumb" src="./altoslab_cui_avatar_800x800.png" alt="奶茶色無線藍牙鍵盤" width="112" height="112" loading="lazy">
     <span class="code-pill">#05</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top-row">
+      <span class="badge">實測推薦</span>
+      
+    </div>
+    <h2 class="card-title">奶茶色無線藍牙鍵盤</h2>
+    <p class="card-note"></p>
+    <div class="card-footer">
+      <span class="card-price">看賣場優惠</span>
+      <a class="cta-btn" href="https://s.shopee.tw/4qHqASMsiy" target="_blank" rel="noopener noreferrer" aria-label="前往賣場查看 奶茶色無線藍牙鍵盤">蝦皮賣場 →</a>
+    </div>
+  </div>
+</article>
+<article class="card" data-category="home" data-network="coupang" data-search="酷澎台灣火箭速配首購專區  #06 coupang">
+  <div class="card-thumb-wrap">
+    <img class="card-thumb" src="./altoslab_cui_avatar_800x800.png" alt="酷澎台灣火箭速配首購專區" width="112" height="112" loading="lazy">
+    <span class="code-pill">#06</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top-row">
+      <span class="badge">酷澎速配</span>
+      
+    </div>
+    <h2 class="card-title">酷澎台灣火箭速配首購專區</h2>
+    <p class="card-note"></p>
+    <div class="card-footer">
+      <span class="card-price">看賣場優惠</span>
+      <a class="cta-btn" href="https://link.tw.coupang.com/a/jsVVbrWmYe" target="_blank" rel="noopener noreferrer" aria-label="前往賣場查看 酷澎台灣火箭速配首購專區">酷澎賣場 →</a>
+    </div>
+  </div>
+</article>
+<article class="card" data-category="home" data-network="shopee" data-search="a類雲感木棉大豆冬被（台灣出貨）  #07 shopee">
+  <div class="card-thumb-wrap">
+    <img class="card-thumb" src="./altoslab_cui_avatar_800x800.png" alt="A類雲感木棉大豆冬被（台灣出貨）" width="112" height="112" loading="lazy">
+    <span class="code-pill">#07</span>
+  </div>
+  <div class="card-body">
+    <div class="card-top-row">
+      <span class="badge">實測推薦</span>
+      
+    </div>
+    <h2 class="card-title">A類雲感木棉大豆冬被（台灣出貨）</h2>
+    <p class="card-note"></p>
+    <div class="card-footer">
+      <span class="card-price">看賣場優惠</span>
+      <a class="cta-btn" href="https://s.shopee.tw/9AQZK65wbB" target="_blank" rel="noopener noreferrer" aria-label="前往賣場查看 A類雲感木棉大豆冬被（台灣出貨）">蝦皮賣場 →</a>
+    </div>
+  </div>
+</article>
+<article class="card" data-category="beauty" data-network="shopee" data-search="韓系撞色翻領寬鬆針織開衫外套 領口羅紋夠厚實不顯廉價，單穿或當外搭開衫都很乾淨 #08 shopee">
+  <div class="card-thumb-wrap">
+    <img class="card-thumb" src="./thumbs/item_08.png" alt="韓系撞色翻領寬鬆針織開衫外套" width="112" height="112" loading="lazy">
+    <span class="code-pill">#08</span>
   </div>
   <div class="card-body">
     <div class="card-top-row">
@@ -338,10 +395,10 @@
     </div>
   </div>
 </article>
-<article class="card" data-category="beauty" data-network="shopee" data-search="韓系慵懶鏤空寬鬆針織上衣 微透膚針織疊穿小可愛剛剛好，質感不輸韓國代購 #06 shopee">
+<article class="card" data-category="beauty" data-network="shopee" data-search="韓系慵懶鏤空寬鬆針織上衣 微透膚針織疊穿小可愛剛剛好，質感不輸韓國代購 #09 shopee">
   <div class="card-thumb-wrap">
-    <img class="card-thumb" src="./thumbs/item_06.jpg" alt="韓系慵懶鏤空寬鬆針織上衣" width="112" height="112" loading="lazy">
-    <span class="code-pill">#06</span>
+    <img class="card-thumb" src="./thumbs/item_09.jpg" alt="韓系慵懶鏤空寬鬆針織上衣" width="112" height="112" loading="lazy">
+    <span class="code-pill">#09</span>
   </div>
   <div class="card-body">
     <div class="card-top-row">
@@ -356,24 +413,6 @@
     </div>
   </div>
 </article>
-<article class="card" data-category="home" data-network="shopee" data-search="a類雲感木棉大豆冬被（台灣出貨） 蓬鬆回彈不悶汗，租屋處沒有烘衣機也好洗好乾 #07 shopee">
-  <div class="card-thumb-wrap">
-    <img class="card-thumb" src="./thumbs/item_07.jpg" alt="A類雲感木棉大豆冬被（台灣出貨）" width="112" height="112" loading="lazy">
-    <span class="code-pill">#07</span>
-  </div>
-  <div class="card-body">
-    <div class="card-top-row">
-      <span class="badge">過冬必買</span>
-      <span class="meta-chip">高分潤 18%</span>
-    </div>
-    <h2 class="card-title">A類雲感木棉大豆冬被（台灣出貨）</h2>
-    <p class="card-note">蓬鬆回彈不悶汗，租屋處沒有烘衣機也好洗好乾</p>
-    <div class="card-footer">
-      <span class="card-price">NT$1,477</span>
-      <a class="cta-btn" href="https://s.shopee.tw/9AQZK65wbB" target="_blank" rel="noopener noreferrer" aria-label="前往賣場查看 A類雲感木棉大豆冬被（台灣出貨）">蝦皮賣場 →</a>
-    </div>
-  </div>
-</article>
     </section>
     <div id="empty-state" class="empty-state" data-state="empty" hidden>
       <p>這一分類還沒有上架或找不到符合條件的好物（酷澎第一批實測清單即將補上），點下方先逛全部好物</p>
@@ -381,7 +420,7 @@
     </div>
     <footer class="footer">
       <p>內含蝦皮聯盟／酷澎分潤計畫合作連結 · 商品價格、庫存與優惠依各平台即時頁面為準</p>
-      <p>更新時間：2026-12-13 21:55 (Asia/Taipei)</p>
+      <p>更新時間：2026-12-15 08:52 (Asia/Taipei)</p>
     </footer>
   </main>
   <script>
@@ -401,7 +440,12 @@
           var cat = card.getAttribute("data-category") || "";
           var net = card.getAttribute("data-network") || "shopee";
           var hay = card.getAttribute("data-search") || "";
-          var catMatch = (activeCat === "all" || cat === activeCat || net === activeCat);
+          var catMatch = (
+            activeCat === "all" ||
+            cat === activeCat ||
+            net === activeCat ||
+            (net === "both" && (activeCat === "shopee" || activeCat === "coupang"))
+          );
           var show = catMatch && (!term || hay.indexOf(term) !== -1);
           card.hidden = !show;
           if (show) { visibleCount += 1; }
